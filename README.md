@@ -1,1 +1,1 @@
-# Spring-boot-Hospital-Management-System_miniproject
+https://github.com/NamitaUpadhye/Spring-boot-Hospital-Management-System_miniproject/blob/main/Screenshot%202026-11-29%20223232.png
